@@ -1,0 +1,93 @@
+/* Google Fotos — Grupo Perussi */
+.gfotos-gp { margin: 1.5rem 0; }
+.gfotos-gp-titulo { font-weight: 700; font-size: 1.15rem; margin: 0 0 .8rem; }
+.gfotos-gp-link { margin: .8rem 0 0; font-size: .92rem; }
+.gfotos-gp-erro {
+  padding: 1rem; border: 1px solid #e0b4b4; background: #fdf3f3; border-radius: 12px;
+}
+.gfotos-gp-item { margin: 0; }
+.gfotos-gp-item img { display: block; width: 100%; height: auto; border-radius: 8px; }
+
+/* Grade */
+.gfotos-gp-grade .gfotos-gp-itens {
+  display: grid;
+  grid-template-columns: repeat(var(--gfotos-colunas, 3), 1fr);
+  gap: 10px;
+}
+.gfotos-gp-grade .gfotos-gp-item img { aspect-ratio: 1 / 1; object-fit: cover; }
+
+/* Mosaico */
+.gfotos-gp-mosaico .gfotos-gp-itens {
+  column-count: var(--gfotos-colunas, 3);
+  column-gap: 10px;
+}
+.gfotos-gp-mosaico .gfotos-gp-item { break-inside: avoid; margin-bottom: 10px; }
+
+/* Lista */
+.gfotos-gp-lista .gfotos-gp-itens { display: grid; gap: 16px; }
+
+/* Carrossel e slideshow */
+.gfotos-gp-palco {
+  position: relative; background: #111; border-radius: 12px; overflow: hidden;
+}
+.gfotos-gp-slide { display: none; margin: 0; }
+.gfotos-gp-slide.gfotos-gp-ativo { display: block; }
+.gfotos-gp-slide img {
+  display: block; width: 100%; height: auto; max-height: 78vh; object-fit: contain;
+}
+.gfotos-gp-nav {
+  position: absolute; top: 50%; transform: translateY(-50%);
+  width: 44px; height: 44px; border: 0; border-radius: 999px;
+  background: rgba(0,0,0,.55); color: #fff; font-size: 28px; line-height: 1;
+  cursor: pointer;
+}
+.gfotos-gp-ant { left: 10px; }
+.gfotos-gp-prox { right: 10px; }
+.gfotos-gp-contador {
+  position: absolute; right: 12px; bottom: 10px;
+  background: rgba(0,0,0,.55); color: #fff; font-size: .85rem;
+  padding: .15rem .6rem; border-radius: 999px;
+}
+.gfotos-gp-miniaturas {
+  display: flex; gap: 8px; overflow-x: auto; padding: 10px 2px 4px;
+}
+.gfotos-gp-mini {
+  flex: 0 0 auto; width: 72px; height: 72px; padding: 0; border: 2px solid transparent;
+  border-radius: 8px; overflow: hidden; cursor: pointer; background: none;
+}
+.gfotos-gp-mini.gfotos-gp-ativo { border-color: #8a6d1b; }
+.gfotos-gp-mini img { display: block; width: 100%; height: 100%; object-fit: cover; }
+
+/* Lightbox */
+.gfotos-gp-lightbox {
+  position: fixed; inset: 0; z-index: 99999; background: rgba(0,0,0,.92);
+  display: flex; align-items: center; justify-content: center;
+}
+.gfotos-gp-lightbox img { max-width: 94vw; max-height: 90vh; border-radius: 6px; }
+.gfotos-gp-lb-fechar, .gfotos-gp-lb-ant, .gfotos-gp-lb-prox {
+  position: absolute; border: 0; border-radius: 999px; cursor: pointer;
+  background: rgba(255,255,255,.15); color: #fff; width: 46px; height: 46px;
+  font-size: 26px; line-height: 1;
+}
+.gfotos-gp-lb-fechar { top: 14px; right: 14px; }
+.gfotos-gp-lb-ant { left: 14px; top: 50%; transform: translateY(-50%); }
+.gfotos-gp-lb-prox { right: 14px; top: 50%; transform: translateY(-50%); }
+.gfotos-gp-lb-contador {
+  position: absolute; bottom: 14px; left: 50%; transform: translateX(-50%);
+  color: #fff; font-size: .9rem;
+}
+
+@media (max-width: 700px) {
+  .gfotos-gp-grade .gfotos-gp-itens { grid-template-columns: repeat(2, 1fr); }
+  .gfotos-gp-mosaico .gfotos-gp-itens { column-count: 2; }
+}
+
+/* Botão "mostrar mais..." */
+.gfotos-gp-oculto { display: none !important; }
+.gfotos-gp-mais-wrap { text-align: center; margin: 1rem 0 0; }
+.gfotos-gp-mais {
+  display: inline-block; padding: .55rem 1.4rem; border-radius: 999px;
+  border: 1px solid #8a6d1b; background: #fff; color: #6b5312;
+  font: inherit; font-weight: 600; cursor: pointer;
+}
+.gfotos-gp-mais:hover { background: #f3ead2; }

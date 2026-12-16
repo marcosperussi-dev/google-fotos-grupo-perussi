@@ -1,0 +1,17 @@
+/* Google Fotos — Grupo Perussi: editor */
+.gfotos-gp-modal {
+  position: fixed; inset: 0; z-index: 100000;
+  background: rgba(0,0,0,.55);
+  display: flex; align-items: center; justify-content: center;
+}
+.gfotos-gp-modal[hidden] { display: none; }
+.gfotos-gp-modal-caixa {
+  background: #fff; border-radius: 10px; padding: 20px 24px;
+  width: min(520px, 92vw); max-height: 90vh; overflow-y: auto;
+  box-shadow: 0 12px 40px rgba(0,0,0,.3);
+}
+.gfotos-gp-modal-caixa h2 { margin-top: 0; }
+.gfotos-gp-modal-linha { display: flex; gap: 20px; flex-wrap: wrap; }
+.gfotos-gp-modal-acoes { text-align: right; margin-bottom: 0; }
+.gfotos-gp-modal-acoes .button { margin-left: 8px; }
+.gfotos-gp-credito { font-size: 12px; opacity: .75; margin: 12px 0 0; }
