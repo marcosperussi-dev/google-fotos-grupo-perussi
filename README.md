@@ -1,5 +1,8 @@
 # Google Fotos – Grupo Perussi
 
+
+![Tela do plugin](screenshots/google-fotos-grupo-perussi.png)
+
 Plugin WordPress que exibe um **álbum público do Google Fotos** no site, com botão e bloco no editor para inserir o álbum sem mexer em código.
 
 - Shortcode `[google_fotos url="..." modo="grade" colunas="3"]`
